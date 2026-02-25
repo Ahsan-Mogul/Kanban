@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kanban Board</title>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div class="right">
+                <h1>Kanban Board</h1>
+            </div>
+            <div class="left">
+                <button id="toggleModal">Add new Task</button>
+            </div>
+        </nav>
+        <section class="board">
+            <div id="todo" class="task-column ">
+                <div class="task-column--header">
+                    <div class="right">
+                        <h2>To Do</h2>
+                    </div>
+                    <div class="left"> 
+                        <p id="task-count">Count: <span>0</span></p>
+                    </div>
+                </div>
+
+                <div id="todo-taskList" class="task-list">
+
+                </div>
+
+            </div>
+
+            <div id="progress" class="task-column">
+                <div class="task-column--header">
+                    <div class="right">
+                        <h2>In Progress</h2>
+                    </div>
+                    <div class="left"> 
+                        <p id="task-count">Count: <span>0</span></p>
+                    </div>
+                </div>
+
+                <div id="progress-taskList" class="task-list">
+
+                </div>
+
+            </div>
+
+            <div id="done" class="task-column">
+                <div class="task-column--header">
+                    <div class="right">
+                        <h2>Done</h2>
+                    </div>
+                    <div class="left"> 
+                        <p id="task-count">Count: <span>0</span></p>
+                    </div>
+                </div>
+
+                <div id="done-taskList" class="task-list">
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal add-new-task" id="modal">
+        <div class="modal-bg"></div>
+        <div class="modal-content">
+            <h3 class="modal-title">Add New Task</h3>
+            <form>
+                <div class="filed-div">
+                    <label for="task-title">Task Title</label>
+                    <input type="text" class="task-input" placeholder="title..." id="task-title" name="task-title"
+                        required>
+                </div>
+                <div class="filed-div">
+                    <label for="task-desc">Task Description</label>
+                    <textarea id="task-desc" name="task-desc" placeholder="description..." required></textarea>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit" id="add-new--task" class="submit-btn">Add Task</button>
+                    <button type="button" id="cancel-btn" class="cancel-btn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
